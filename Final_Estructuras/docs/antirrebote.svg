@@ -1,0 +1,30 @@
+<svg viewBox="0 0 760 250" width="94%" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="md" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+  <g font-size="11" text-anchor="middle">
+    <rect x="20" y="100" width="130" height="50" rx="22" fill="#eef2f7" stroke="#1d3f6e" stroke-width="1.6"/><text x="85" y="122" font-weight="bold">SUELTO</text><text x="85" y="137" font-size="9">estable = false</text>
+    <rect x="290" y="20" width="180" height="50" rx="22" fill="#fff8e6" stroke="#9a5b00" stroke-width="1.6"/><text x="380" y="42" font-weight="bold">VERIFICANDO</text><text x="380" y="57" font-size="9">lectura ≠ estable, cuenta 30 ms</text>
+    <rect x="610" y="100" width="130" height="50" rx="22" fill="#e6f3e8" stroke="#1d6b2a" stroke-width="1.8"/><text x="675" y="122" font-weight="bold">PRESIONADO</text><text x="675" y="137" font-size="9">estable = true</text>
+    <rect x="290" y="180" width="180" height="50" rx="22" fill="#fff8e6" stroke="#9a5b00" stroke-width="1.6"/><text x="380" y="202" font-weight="bold">VERIFICANDO</text><text x="380" y="217" font-size="9">lectura ≠ estable, cuenta 30 ms</text>
+  </g>
+  <g stroke="#222" stroke-width="1.3" fill="none">
+    <line x1="120" y1="100" x2="292" y2="52" marker-end="url(#md)"/>
+    <line x1="300" y1="66" x2="140" y2="110" marker-end="url(#md)" stroke-dasharray="5 3"/>
+    <line x1="470" y1="45" x2="650" y2="100" marker-end="url(#md)"/>
+    <line x1="660" y1="150" x2="468" y2="205" marker-end="url(#md)"/>
+    <line x1="462" y1="188" x2="620" y2="146" marker-end="url(#md)" stroke-dasharray="5 3"/>
+    <line x1="292" y1="205" x2="110" y2="150" marker-end="url(#md)"/>
+    <path d="M360,20 C350,-8 410,-8 400,18" marker-end="url(#md)"/>
+    <path d="M700,100 C720,62 750,80 735,104" marker-end="url(#md)"/>
+  </g>
+  <g font-size="9.5" fill="#333">
+    <text x="150" y="62" text-anchor="middle">flanco: tCambio = ahora</text>
+    <text x="230" y="104" text-anchor="middle" fill="#9a5b00">rebote: vuelve</text>
+    <text x="440" y="10" text-anchor="start" fill="#9a5b00">otro rebote: tCambio = ahora</text>
+    <text x="590" y="58" text-anchor="middle">30 ms sin cambios</text><text x="590" y="70" text-anchor="middle">tPresion = ahora</text>
+    <text x="700" y="64" text-anchor="middle" font-weight="bold">5 s → LARGA</text>
+    <text x="600" y="196" text-anchor="start">soltar: flanco</text>
+    <text x="545" y="152" text-anchor="middle" fill="#9a5b00">rebote</text>
+    <text x="185" y="198" text-anchor="middle">30 ms sin cambios</text><text x="185" y="210" text-anchor="middle" font-weight="bold">→ CORTA (si no fue larga)</text>
+  </g>
+  <text x="20" y="244" font-size="9" fill="#555">Sin delay(): cada llamada (cada 10 ms) solo compara millis() y retorna. Línea punteada = rebote descartado.</text>
+</svg>
